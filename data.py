@@ -1,1 +1,1 @@
-print("Hello Git")
+name = "Krishna"
